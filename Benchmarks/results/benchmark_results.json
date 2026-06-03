@@ -1,0 +1,583 @@
+{
+  "project": "Prime Sieve Algorithms",
+  "raw_results": [
+    {
+      "suite": "sieve",
+      "category": "Hard",
+      "algorithm": "eratosthenes_basic",
+      "input_label": "1e4",
+      "input_value": 10000,
+      "elapsed_seconds": 0.0004345829365774989,
+      "result_summary": 1229
+    },
+    {
+      "suite": "sieve",
+      "category": "Hard",
+      "algorithm": "eratosthenes_basic",
+      "input_label": "5e4",
+      "input_value": 50000,
+      "elapsed_seconds": 0.0023892499739304185,
+      "result_summary": 5133
+    },
+    {
+      "suite": "sieve",
+      "category": "Hard",
+      "algorithm": "eratosthenes_basic",
+      "input_label": "1e5",
+      "input_value": 100000,
+      "elapsed_seconds": 0.005060333060100675,
+      "result_summary": 9592
+    },
+    {
+      "suite": "sieve",
+      "category": "Hard",
+      "algorithm": "eratosthenes_list",
+      "input_label": "1e4",
+      "input_value": 10000,
+      "elapsed_seconds": 0.00023316708393394947,
+      "result_summary": 1229
+    },
+    {
+      "suite": "sieve",
+      "category": "Hard",
+      "algorithm": "eratosthenes_list",
+      "input_label": "5e4",
+      "input_value": 50000,
+      "elapsed_seconds": 0.0011585410684347153,
+      "result_summary": 5133
+    },
+    {
+      "suite": "sieve",
+      "category": "Hard",
+      "algorithm": "eratosthenes_list",
+      "input_label": "1e5",
+      "input_value": 100000,
+      "elapsed_seconds": 0.002426833030767739,
+      "result_summary": 9592
+    },
+    {
+      "suite": "sieve",
+      "category": "Hard",
+      "algorithm": "eratosthenes_bit",
+      "input_label": "1e4",
+      "input_value": 10000,
+      "elapsed_seconds": 0.002592874923720956,
+      "result_summary": 1229
+    },
+    {
+      "suite": "sieve",
+      "category": "Hard",
+      "algorithm": "eratosthenes_bit",
+      "input_label": "5e4",
+      "input_value": 50000,
+      "elapsed_seconds": 0.03881995799019933,
+      "result_summary": 5133
+    },
+    {
+      "suite": "sieve",
+      "category": "Hard",
+      "algorithm": "eratosthenes_bit",
+      "input_label": "1e5",
+      "input_value": 100000,
+      "elapsed_seconds": 0.14661029202397913,
+      "result_summary": 9592
+    },
+    {
+      "suite": "sieve",
+      "category": "Hard",
+      "algorithm": "linear_sieve",
+      "input_label": "1e4",
+      "input_value": 10000,
+      "elapsed_seconds": 0.0009203749941661954,
+      "result_summary": 1229
+    },
+    {
+      "suite": "sieve",
+      "category": "Hard",
+      "algorithm": "linear_sieve",
+      "input_label": "5e4",
+      "input_value": 50000,
+      "elapsed_seconds": 0.004711374989710748,
+      "result_summary": 5133
+    },
+    {
+      "suite": "sieve",
+      "category": "Hard",
+      "algorithm": "linear_sieve",
+      "input_label": "1e5",
+      "input_value": 100000,
+      "elapsed_seconds": 0.009345875005237758,
+      "result_summary": 9592
+    },
+    {
+      "suite": "primality",
+      "category": "Hard",
+      "algorithm": "aks",
+      "input_label": "prime_97",
+      "input_value": 97,
+      "elapsed_seconds": 0.025511667015962303,
+      "result_summary": 1
+    },
+    {
+      "suite": "primality",
+      "category": "Hard",
+      "algorithm": "aks",
+      "input_label": "composite_221",
+      "input_value": 221,
+      "elapsed_seconds": 6.17500627413392e-05,
+      "result_summary": 0
+    },
+    {
+      "suite": "primality",
+      "category": "Hard",
+      "algorithm": "aks",
+      "input_label": "carmichael_561",
+      "input_value": 561,
+      "elapsed_seconds": 0.00013508403208106756,
+      "result_summary": 0
+    },
+    {
+      "suite": "primality",
+      "category": "Hard",
+      "algorithm": "aks",
+      "input_label": "prime_1009",
+      "input_value": 1009,
+      "elapsed_seconds": 0.6567272499669343,
+      "result_summary": 1
+    },
+    {
+      "suite": "primality",
+      "category": "Hard",
+      "algorithm": "aks",
+      "input_label": "composite_1025",
+      "input_value": 1025,
+      "elapsed_seconds": 0.00029158301185816526,
+      "result_summary": 0
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "fermat",
+      "input_label": "prime_97",
+      "input_value": 97,
+      "elapsed_seconds": 3.0082999728620052e-05,
+      "result_summary": 1
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "fermat",
+      "input_label": "composite_221",
+      "input_value": 221,
+      "elapsed_seconds": 1.0291929356753826e-05,
+      "result_summary": 0
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "fermat",
+      "input_label": "carmichael_561",
+      "input_value": 561,
+      "elapsed_seconds": 1.1291936971247196e-05,
+      "result_summary": 0
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "fermat",
+      "input_label": "prime_1009",
+      "input_value": 1009,
+      "elapsed_seconds": 1.2625008821487427e-05,
+      "result_summary": 1
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "fermat",
+      "input_label": "composite_1025",
+      "input_value": 1025,
+      "elapsed_seconds": 8.500064723193645e-06,
+      "result_summary": 0
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "miller_rabin_prob",
+      "input_label": "prime_97",
+      "input_value": 97,
+      "elapsed_seconds": 1.720793079584837e-05,
+      "result_summary": 1
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "miller_rabin_prob",
+      "input_label": "composite_221",
+      "input_value": 221,
+      "elapsed_seconds": 8.749775588512421e-07,
+      "result_summary": 0
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "miller_rabin_prob",
+      "input_label": "carmichael_561",
+      "input_value": 561,
+      "elapsed_seconds": 4.169996827840805e-07,
+      "result_summary": 0
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "miller_rabin_prob",
+      "input_label": "prime_1009",
+      "input_value": 1009,
+      "elapsed_seconds": 1.5916069969534874e-05,
+      "result_summary": 1
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "miller_rabin_prob",
+      "input_label": "composite_1025",
+      "input_value": 1025,
+      "elapsed_seconds": 3.3294782042503357e-07,
+      "result_summary": 0
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "miller_rabin_grh",
+      "input_label": "prime_97",
+      "input_value": 97,
+      "elapsed_seconds": 1.7999904230237007e-05,
+      "result_summary": 1
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "miller_rabin_grh",
+      "input_label": "composite_221",
+      "input_value": 221,
+      "elapsed_seconds": 5.00003807246685e-07,
+      "result_summary": 0
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "miller_rabin_grh",
+      "input_label": "carmichael_561",
+      "input_value": 561,
+      "elapsed_seconds": 2.9208604246377945e-07,
+      "result_summary": 0
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "miller_rabin_grh",
+      "input_label": "prime_1009",
+      "input_value": 1009,
+      "elapsed_seconds": 4.225003067404032e-05,
+      "result_summary": 1
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "miller_rabin_grh",
+      "input_label": "composite_1025",
+      "input_value": 1025,
+      "elapsed_seconds": 3.7509016692638397e-07,
+      "result_summary": 0
+    }
+  ],
+  "summary_results": [
+    {
+      "suite": "primality",
+      "category": "Hard",
+      "algorithm": "aks",
+      "input_label": "prime_97",
+      "input_value": 97,
+      "average_seconds": 0.025511667015962303,
+      "repeat_count": 1
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "fermat",
+      "input_label": "prime_97",
+      "input_value": 97,
+      "average_seconds": 3.0082999728620052e-05,
+      "repeat_count": 1
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "miller_rabin_grh",
+      "input_label": "prime_97",
+      "input_value": 97,
+      "average_seconds": 1.7999904230237007e-05,
+      "repeat_count": 1
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "miller_rabin_prob",
+      "input_label": "prime_97",
+      "input_value": 97,
+      "average_seconds": 1.720793079584837e-05,
+      "repeat_count": 1
+    },
+    {
+      "suite": "primality",
+      "category": "Hard",
+      "algorithm": "aks",
+      "input_label": "composite_221",
+      "input_value": 221,
+      "average_seconds": 6.17500627413392e-05,
+      "repeat_count": 1
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "fermat",
+      "input_label": "composite_221",
+      "input_value": 221,
+      "average_seconds": 1.0291929356753826e-05,
+      "repeat_count": 1
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "miller_rabin_grh",
+      "input_label": "composite_221",
+      "input_value": 221,
+      "average_seconds": 5.00003807246685e-07,
+      "repeat_count": 1
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "miller_rabin_prob",
+      "input_label": "composite_221",
+      "input_value": 221,
+      "average_seconds": 8.749775588512421e-07,
+      "repeat_count": 1
+    },
+    {
+      "suite": "primality",
+      "category": "Hard",
+      "algorithm": "aks",
+      "input_label": "carmichael_561",
+      "input_value": 561,
+      "average_seconds": 0.00013508403208106756,
+      "repeat_count": 1
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "fermat",
+      "input_label": "carmichael_561",
+      "input_value": 561,
+      "average_seconds": 1.1291936971247196e-05,
+      "repeat_count": 1
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "miller_rabin_grh",
+      "input_label": "carmichael_561",
+      "input_value": 561,
+      "average_seconds": 2.9208604246377945e-07,
+      "repeat_count": 1
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "miller_rabin_prob",
+      "input_label": "carmichael_561",
+      "input_value": 561,
+      "average_seconds": 4.169996827840805e-07,
+      "repeat_count": 1
+    },
+    {
+      "suite": "primality",
+      "category": "Hard",
+      "algorithm": "aks",
+      "input_label": "prime_1009",
+      "input_value": 1009,
+      "average_seconds": 0.6567272499669343,
+      "repeat_count": 1
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "fermat",
+      "input_label": "prime_1009",
+      "input_value": 1009,
+      "average_seconds": 1.2625008821487427e-05,
+      "repeat_count": 1
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "miller_rabin_grh",
+      "input_label": "prime_1009",
+      "input_value": 1009,
+      "average_seconds": 4.225003067404032e-05,
+      "repeat_count": 1
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "miller_rabin_prob",
+      "input_label": "prime_1009",
+      "input_value": 1009,
+      "average_seconds": 1.5916069969534874e-05,
+      "repeat_count": 1
+    },
+    {
+      "suite": "primality",
+      "category": "Hard",
+      "algorithm": "aks",
+      "input_label": "composite_1025",
+      "input_value": 1025,
+      "average_seconds": 0.00029158301185816526,
+      "repeat_count": 1
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "fermat",
+      "input_label": "composite_1025",
+      "input_value": 1025,
+      "average_seconds": 8.500064723193645e-06,
+      "repeat_count": 1
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "miller_rabin_grh",
+      "input_label": "composite_1025",
+      "input_value": 1025,
+      "average_seconds": 3.7509016692638397e-07,
+      "repeat_count": 1
+    },
+    {
+      "suite": "primality",
+      "category": "Soft",
+      "algorithm": "miller_rabin_prob",
+      "input_label": "composite_1025",
+      "input_value": 1025,
+      "average_seconds": 3.3294782042503357e-07,
+      "repeat_count": 1
+    },
+    {
+      "suite": "sieve",
+      "category": "Hard",
+      "algorithm": "eratosthenes_basic",
+      "input_label": "1e4",
+      "input_value": 10000,
+      "average_seconds": 0.0004345829365774989,
+      "repeat_count": 1
+    },
+    {
+      "suite": "sieve",
+      "category": "Hard",
+      "algorithm": "eratosthenes_bit",
+      "input_label": "1e4",
+      "input_value": 10000,
+      "average_seconds": 0.002592874923720956,
+      "repeat_count": 1
+    },
+    {
+      "suite": "sieve",
+      "category": "Hard",
+      "algorithm": "eratosthenes_list",
+      "input_label": "1e4",
+      "input_value": 10000,
+      "average_seconds": 0.00023316708393394947,
+      "repeat_count": 1
+    },
+    {
+      "suite": "sieve",
+      "category": "Hard",
+      "algorithm": "linear_sieve",
+      "input_label": "1e4",
+      "input_value": 10000,
+      "average_seconds": 0.0009203749941661954,
+      "repeat_count": 1
+    },
+    {
+      "suite": "sieve",
+      "category": "Hard",
+      "algorithm": "eratosthenes_basic",
+      "input_label": "5e4",
+      "input_value": 50000,
+      "average_seconds": 0.0023892499739304185,
+      "repeat_count": 1
+    },
+    {
+      "suite": "sieve",
+      "category": "Hard",
+      "algorithm": "eratosthenes_bit",
+      "input_label": "5e4",
+      "input_value": 50000,
+      "average_seconds": 0.03881995799019933,
+      "repeat_count": 1
+    },
+    {
+      "suite": "sieve",
+      "category": "Hard",
+      "algorithm": "eratosthenes_list",
+      "input_label": "5e4",
+      "input_value": 50000,
+      "average_seconds": 0.0011585410684347153,
+      "repeat_count": 1
+    },
+    {
+      "suite": "sieve",
+      "category": "Hard",
+      "algorithm": "linear_sieve",
+      "input_label": "5e4",
+      "input_value": 50000,
+      "average_seconds": 0.004711374989710748,
+      "repeat_count": 1
+    },
+    {
+      "suite": "sieve",
+      "category": "Hard",
+      "algorithm": "eratosthenes_basic",
+      "input_label": "1e5",
+      "input_value": 100000,
+      "average_seconds": 0.005060333060100675,
+      "repeat_count": 1
+    },
+    {
+      "suite": "sieve",
+      "category": "Hard",
+      "algorithm": "eratosthenes_bit",
+      "input_label": "1e5",
+      "input_value": 100000,
+      "average_seconds": 0.14661029202397913,
+      "repeat_count": 1
+    },
+    {
+      "suite": "sieve",
+      "category": "Hard",
+      "algorithm": "eratosthenes_list",
+      "input_label": "1e5",
+      "input_value": 100000,
+      "average_seconds": 0.002426833030767739,
+      "repeat_count": 1
+    },
+    {
+      "suite": "sieve",
+      "category": "Hard",
+      "algorithm": "linear_sieve",
+      "input_label": "1e5",
+      "input_value": 100000,
+      "average_seconds": 0.009345875005237758,
+      "repeat_count": 1
+    }
+  ]
+}
