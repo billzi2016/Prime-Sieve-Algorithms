@@ -70,11 +70,10 @@ Prime-Sieve-Algorithms/
 │   ├── benchmark_runner.py
 │   └── plot_results.py
 │
-├── Docs/
-│   └── riemann_hypothesis.md
-│
 ├── LICENSE
 ├── PRD.md
+├── TIME_SPACE_COMPLEXITY_ANALYSIS.md
+├── riemann_hypothesis.md
 └── README.md
 ```
 
@@ -227,7 +226,7 @@ python3 Benchmarks/plot_results.py --input Benchmarks/results/benchmark_results.
 ## 文档索引
 
 - 项目需求文档：[PRD.md](./PRD.md)
-- 数学背景说明：[Docs/riemann_hypothesis.md](./Docs/riemann_hypothesis.md)
+- 数学背景说明：[riemann_hypothesis.md](./riemann_hypothesis.md)
 
 ---
 

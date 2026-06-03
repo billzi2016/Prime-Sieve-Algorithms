@@ -160,7 +160,7 @@
 - 为什么在特定理论条件下它又可视作确定性
 - GRH 与基集合上界之间到底是什么关系
 
-项目需要通过 `Docs/riemann_hypothesis.md` 提供解释。
+项目需要通过根目录下的 `riemann_hypothesis.md` 提供解释。
 
 ### 场景四：作品集展示
 
@@ -285,7 +285,7 @@
 - 绘制折线图或柱状图
 - 展示不同算法的耗时对比
 
-### D. Docs
+### D. 根目录数学文档
 
 #### `riemann_hypothesis.md`
 
@@ -350,12 +350,11 @@ Prime-Sieve-Algorithms/
 │   ├── benchmark_runner.py
 │   └── plot_results.py
 │
-├── Docs/
-│   └── riemann_hypothesis.md
-│
 ├── LICENSE
 ├── README.md
-└── PRD.md
+├── PRD.md
+├── TIME_SPACE_COMPLEXITY_ANALYSIS.md
+└── riemann_hypothesis.md
 ```
 
 目录分层原则如下：
@@ -363,8 +362,8 @@ Prime-Sieve-Algorithms/
 - `Deterministic_Hard/`：强调“数学上严格正确”
 - `Probabilistic_Soft/`：强调“高效，但需说明概率性或理论条件”
 - `Benchmarks/`：强调“实验与结果对比”
-- `Docs/`：强调“数学背景与说明材料”
 - 根目录：强调“入口文件与项目级说明”
+- `riemann_hypothesis.md`：单独放在根目录，保持小项目结构平铺，减少不必要嵌套
 
 ---
 
@@ -564,7 +563,7 @@ README 应尽量做到：
 
 ## 11.2 数学文档需求
 
-`Docs/riemann_hypothesis.md` 至少应说明：
+`riemann_hypothesis.md` 至少应说明：
 
 - 黎曼猜想（RH）是什么
 - 广义黎曼猜想（GRH）是什么
